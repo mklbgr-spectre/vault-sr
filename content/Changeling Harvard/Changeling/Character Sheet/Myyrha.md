@@ -38,9 +38,9 @@
 ## Arts
 | Art       | Value   | Notes                          |
 | --------- | ------- | ------------------------------ |
-| Chicanery | ●●○○○   | Trick of the Light, Unseen Veil |
-| Skycraft  | ●●●○○   | Howling Gale, Electrical Gremlins |
-| Sovereign | ●○○○○   | Protocol                       |
+| Chicanery | ●●○○○   | Trick of the Light, Veiled Eyes |
+| Skycraft  | ●●○○○   | Howling Gale, Electrical Gremlins |
+| Sovereign | ●●○○○   | Protocol, Grandeur             |
 | Spring    | ●○○○○   | Awaken — gained Session 6 downtime |
 
 ## Realms
@@ -53,9 +53,9 @@
 | Trait     | Value       |
 | --------- | ----------- |
 | Glamour   | ●●●●● ●○○○○ |
-| Willpower | ●●●●●       |
+| Willpower | ●●●●● ●○○○○ |
 | Banality  | ●●●○○       |
-| Nightmare | ○○○○○       |
+| Nightmare | ●●○○○       |
 
 
 ## Health Levels

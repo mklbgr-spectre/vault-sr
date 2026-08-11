@@ -88,3 +88,21 @@ Each scenario shows current Mira vs. a slightly-more-authoritarian Mira. The war
 **Slightly-more Mira makes the gap** and lets other people decide what to do with it — or holds it herself with more composure.
 
 The behavior often looks almost the same. The *quality* of it is different.
+
+---
+
+## Session 011 — What Actually Happened
+
+The arc got stress-tested before any of this behavioral work had time to settle.
+
+**The unleashing.** Mira cast Skycraft under an overcast sky, rolled 3 successes against an Art rating of 2, and the Dreaming rabbit-pawed it. Thea's fae mien was killed. She will be out for about a week.
+
+**The context that matters.** This was not a reckless choice. A previous encounter with two shadow wolves had already badly hurt Asher and Thea. This fight had three wolves plus the Butcher, with Mira stunned from a botched fear save and the group already bleeding. The assessment that they might all die was accurate. The unleashing was probably the correct call. The Dreaming made it hurt in the worst possible direction.
+
+**The internal split.** Mira is carrying two things that don't cancel each other out:
+- Genuine responsibility for what happened to Thea — she cast, the mien died, that's hers
+- A clear-eyed awareness that Shamus jumping the portal prematurely started the chain. If the plan held, Brychan and Arwyn arrive with them and the unleashing may never have been necessary
+
+She doesn't trust herself to hold the second thing cleanly yet — it looks too much like excuse-making. So she sits on it. Both things are true. She knows it.
+
+**The knighting.** At the end of the downtime month, there will be a formal ceremony. Mira is to be knighted. The party will likely be formally thaned. This is the "external legitimization" trigger from the arc plan — arriving immediately after the most morally weighted session of the campaign. She receives it while still carrying the above.
