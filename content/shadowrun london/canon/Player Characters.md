@@ -87,6 +87,8 @@ All four are **Knight Errant** rank members of the [[Knights of the Chalice]].
 
 **Metaplanar Trial:** The trial manifested as a shifting desert caught between ancient Egypt and her Islamic childhood. At its centre: the train. She was forced to re-enter the memory and guide her younger self to safety — fighting through the armed spirits using magic, refusing to pick up a gun despite the opportunity. Her younger self dissolved into warmth once freed. The trial ended with a spirit merging into her, representing acceptance of both sides of her identity. The GM read the train scene aloud in German to the table during Arc 2.
 
+*Mechanical character sheet (attributes, skills, spells, qualities): [[Relay — Character Sheet]].*
+
 ---
 
 ## Group Notes
